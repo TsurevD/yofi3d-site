@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="58%" stop-color="#F2F6FA"/>
+      <stop offset="100%" stop-color="#DCEBF6"/>
+    </radialGradient>
+    <linearGradient id="moldLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14A8EC"/>
+      <stop offset="100%" stop-color="#0061A4"/>
+    </linearGradient>
+    <linearGradient id="moldRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0061A4"/>
+      <stop offset="100%" stop-color="#023A5C"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="48" fill="url(#bg)"/>
+  <ellipse cx="300" cy="430" rx="165" ry="26" fill="#023A5C" opacity="0.09"/>
+  <!-- Left silicone mold half -->
+  <path d="M135 190 L282 190 L282 405 L135 405 C120 405 110 395 110 380 L110 215 C110 200 120 190 135 190 Z" fill="url(#moldLeft)"/>
+  <path d="M210 220 C238 220 258 248 258 296 C258 340 238 370 210 370 L282 370 L282 220 Z" fill="#EAF5FC" opacity="0.92"/>
+  <!-- Right silicone mold half -->
+  <path d="M318 190 L465 190 C480 190 490 200 490 215 L490 380 C490 395 480 405 465 405 L318 405 Z" fill="url(#moldRight)"/>
+  <path d="M390 220 C362 220 342 248 342 296 C342 340 362 370 390 370 L318 370 L318 220 Z" fill="#EAF5FC" opacity="0.88"/>
+  <!-- Center candle silhouette -->
+  <path d="M300 148 C306 164 316 174 300 192 C284 174 294 164 300 148 Z" fill="#14A8EC"/>
+  <rect x="296" y="192" width="8" height="22" rx="4" fill="#023A5C"/>
+  <!-- Alignment pins -->
+  <rect x="278" y="218" width="12" height="14" rx="4" fill="#023A5C"/>
+  <rect x="278" y="362" width="12" height="14" rx="4" fill="#023A5C"/>
+  <rect x="310" y="218" width="12" height="14" rx="4" fill="#14A8EC"/>
+  <rect x="310" y="362" width="12" height="14" rx="4" fill="#14A8EC"/>
+  <!-- Label badge -->
+  <rect x="195" y="468" width="210" height="46" rx="23" fill="#FFFFFF" stroke="#023A5C" stroke-opacity="0.14" stroke-width="2"/>
+  <text x="300" y="497" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="800" fill="#023A5C" letter-spacing="1">MOLD MAKER</text>
+</svg>

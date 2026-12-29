@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="58%" stop-color="#F2F6FA"/>
+      <stop offset="100%" stop-color="#DCEBF6"/>
+    </radialGradient>
+    <linearGradient id="stand" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#023A5C"/>
+      <stop offset="100%" stop-color="#0061A4"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="48" fill="url(#bg)"/>
+  <ellipse cx="300" cy="436" rx="150" ry="22" fill="#023A5C" opacity="0.1"/>
+  <!-- Stand base -->
+  <rect x="180" y="400" width="240" height="32" rx="12" fill="#023A5C"/>
+  <!-- Stand card -->
+  <rect x="200" y="128" width="200" height="284" rx="26" fill="url(#stand)"/>
+  <rect x="212" y="140" width="176" height="260" rx="20" fill="none" stroke="#14A8EC" stroke-width="3" stroke-opacity="0.7"/>
+  <!-- NFC waves -->
+  <path d="M276 176 A28 28 0 0 1 324 176" fill="none" stroke="#14A8EC" stroke-width="5" stroke-linecap="round"/>
+  <path d="M286 188 A16 16 0 0 1 314 188" fill="none" stroke="#EAF5FC" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="300" cy="198" r="5" fill="#14A8EC"/>
+  <!-- QR tile -->
+  <rect x="236" y="220" width="128" height="128" rx="16" fill="#FFFFFF"/>
+  <!-- QR finder patterns -->
+  <rect x="252" y="236" width="32" height="32" rx="4" fill="none" stroke="#023A5C" stroke-width="6"/>
+  <rect x="262" y="246" width="12" height="12" rx="2" fill="#023A5C"/>
+  <rect x="316" y="236" width="32" height="32" rx="4" fill="none" stroke="#023A5C" stroke-width="6"/>
+  <rect x="326" y="246" width="12" height="12" rx="2" fill="#023A5C"/>
+  <rect x="252" y="300" width="32" height="32" rx="4" fill="none" stroke="#023A5C" stroke-width="6"/>
+  <rect x="262" y="310" width="12" height="12" rx="2" fill="#023A5C"/>
+  <!-- QR data dots -->
+  <rect x="296" y="244" width="10" height="10" rx="2" fill="#0061A4"/>
+  <rect x="296" y="278" width="10" height="10" rx="2" fill="#023A5C"/>
+  <rect x="316" y="278" width="12" height="12" rx="2" fill="#14A8EC"/>
+  <rect x="336" y="282" width="10" height="24" rx="2" fill="#023A5C"/>
+  <rect x="302" y="304" width="16" height="12" rx="2" fill="#0061A4"/>
+  <rect x="328" y="316" width="18" height="16" rx="2" fill="#023A5C"/>
+  <!-- Mini text bar -->
+  <rect x="250" y="366" width="100" height="10" rx="5" fill="#EAF5FC" opacity="0.85"/>
+  <!-- Label badge -->
+  <rect x="180" y="468" width="240" height="46" rx="23" fill="#FFFFFF" stroke="#023A5C" stroke-opacity="0.14" stroke-width="2"/>
+  <text x="300" y="497" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="800" fill="#023A5C" letter-spacing="1">QR &amp; NFC STAND</text>
+</svg>

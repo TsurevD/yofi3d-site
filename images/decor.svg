@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="58%" stop-color="#F2F6FA"/>
+      <stop offset="100%" stop-color="#DCEBF6"/>
+    </radialGradient>
+    <linearGradient id="vase" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#023A5C"/>
+      <stop offset="35%" stop-color="#0061A4"/>
+      <stop offset="68%" stop-color="#14A8EC"/>
+      <stop offset="100%" stop-color="#023A5C"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="48" fill="url(#bg)"/>
+  <ellipse cx="300" cy="436" rx="135" ry="22" fill="#023A5C" opacity="0.1"/>
+  <!-- Ribbed geometric vase body -->
+  <path d="M242 154 C242 140 358 140 358 154 L348 198 C348 228 408 268 408 332 C408 390 368 424 342 430 L258 430 C232 424 192 390 192 332 C192 268 252 228 252 198 Z" fill="url(#vase)"/>
+  <!-- Rib highlights -->
+  <path d="M266 164 L262 204 C262 238 228 274 228 332 C228 378 254 410 272 424" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+  <path d="M300 162 L300 426" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="6" stroke-linecap="round"/>
+  <path d="M334 164 L338 204 C338 238 372 274 372 332 C372 378 346 410 328 424" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+  <!-- Vase rim opening -->
+  <ellipse cx="300" cy="154" rx="58" ry="13" fill="#EAF5FC" stroke="#023A5C" stroke-width="3" stroke-opacity="0.25"/>
+  <!-- Label badge -->
+  <rect x="195" y="468" width="210" height="46" rx="23" fill="#FFFFFF" stroke="#023A5C" stroke-opacity="0.14" stroke-width="2"/>
+  <text x="300" y="497" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="800" fill="#023A5C" letter-spacing="1">HOME DECOR</text>
+</svg>
