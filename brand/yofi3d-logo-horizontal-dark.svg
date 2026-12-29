@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 56" fill="none" role="img" aria-label="Yofi3D">
+  <!-- Hexagon smiling robot symbol (dark mode version) -->
+  <g transform="translate(2, 2) scale(0.8125)">
+    <rect x="4" y="25" width="7" height="14" rx="3.5" fill="#FFFFFF" />
+    <rect x="53" y="25" width="7" height="14" rx="3.5" fill="#FFFFFF" />
+    <path
+      d="M32 6.5L51.5 17.8C53.4 18.9 54.5 20.9 54.5 23.1V40.9C54.5 43.1 53.4 45.1 51.5 46.2L32 57.5L12.5 46.2C10.6 45.1 9.5 43.1 9.5 40.9V23.1C9.5 20.9 10.6 18.9 12.5 17.8L32 6.5Z"
+      fill="#043A5C"
+      stroke="#FFFFFF"
+      stroke-width="4.8"
+      stroke-linejoin="round"
+    />
+    <rect x="16" y="22.5" width="32" height="19" rx="9.5" fill="#0462A2" />
+    <path d="M22.5 33.2C22.5 30.3 24.4 28.6 26.5 28.6C28.6 28.6 30.5 30.3 30.5 33.2" stroke="#1DA8E9" stroke-width="2.9" stroke-linecap="round" />
+    <path d="M33.5 33.2C33.5 30.3 35.4 28.6 37.5 28.6C39.6 28.6 41.5 30.3 41.5 33.2" stroke="#1DA8E9" stroke-width="2.9" stroke-linecap="round" />
+  </g>
+  <!-- Two-tone Yofi3D wordmark for dark background -->
+  <text x="64" y="40" font-family="Rubik, Manrope, Arial, sans-serif" font-size="35" font-weight="800" letter-spacing="-0.8">
+    <tspan fill="#FFFFFF">Yofi</tspan><tspan fill="#1DA8E9">3D</tspan>
+  </text>
+</svg>
