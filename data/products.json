@@ -17,7 +17,7 @@
       "isFeatured": true,
       "isNew": true,
       "isAvailable": true,
-      "colorsJson": "[\"#DC2626\",\"#1D4ED8\",\"#16A34A\",\"#F8FAFC\",\"#18181B\",\"#6B4226\"]",
+      "colorsJson": "[\"#1D4ED8\",\"#DC2626\",\"#16A34A\",\"#F8FAFC\",\"#18181B\",\"#6B4226\"]",
       "sizesJson": "[\"48×70×6.1 мм + NTAG215 + кольцо\"]",
       "imagesJson": "[\"/images/products/keychain-capsule-nfc.jpg\"]",
       "defaultParams": "{\"color\":\"#1D4ED8\"}",
