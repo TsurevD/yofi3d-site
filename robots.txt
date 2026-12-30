@@ -1,0 +1,7 @@
+User-Agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+Host: https://yofi3d.co.il
+Sitemap: https://yofi3d.co.il/sitemap.xml
